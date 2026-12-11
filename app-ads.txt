@@ -4,6 +4,9 @@ anymanager.io, A7676, DIRECT
 google.com, pub-3389025920703065, RESELLER, f08c47fec0942fa0				
 google.com, pub-9058291854443881, RESELLER, f08c47fec0942fa0				
 
+datawrkz.com, mwpmcm1013, DIRECT
+google.com, pub-8856559311549217, RESELLER, f08c47fec0942fa0
+
 thejungletechnology.com, 161193, DIRECT
 pixelverge.com, 161193, DIRECT
 google.com, pub-9911740406682987, RESELLER, f08c47fec0942fa0
